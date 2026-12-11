@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="實驗室網站">
+  <title>聯絡我們｜602 實驗室</title>
+  <!-- 字型：Inter（英文）、Instrument Serif（斜體強調字）、Noto Sans TC（中文） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== 導覽列（每頁相同，修改時請每頁一起改） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">602</span>
+        <span class="logo-text">602 實驗室<small><em>Laboratory</em> 602</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="professor.html">指導教授</a></li>
+        <li><a href="members.html">成員</a></li>
+        <li><a href="research.html">研究方向</a></li>
+        <li><a href="publications.html">論文發表</a></li>
+        <li><a href="activities.html">活動紀錄</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg" aria-hidden="true"><div class="glow"></div></div>
+      <div class="container">
+        <p class="eyebrow">— 602 實驗室</p>
+        <h1>聯絡我們 <em class="serif">Contact</em></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h2 class="section-title">聯絡資訊</h2>
+          <ul class="contact-list big">
+            <li><strong>地址</strong>【郵遞區號】【○○市○○區○○路○號】<br>【○館 602 室】</li>
+            <li><strong>Email</strong><a href="mailto:lab602@example.edu.tw">lab602@example.edu.tw</a></li>
+            <li><strong>電話</strong>(02) 0000-0000 分機 0000</li>
+            <li><strong>交通</strong>【例如：捷運○○站 ○號出口步行 5 分鐘】</li>
+          </ul>
+          <p class="note">對加入實驗室有興趣的同學，歡迎來信並附上簡歷與成績單。</p>
+        </div>
+        <div class="map-wrap">
+          <!-- 換地圖：Google 地圖搜尋學校 → 分享 → 嵌入地圖 → 複製 iframe 的 src 貼到下面 -->
+          <iframe
+            src="https://www.google.com/maps?q=Taipei&output=embed"
+            title="實驗室位置地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 頁尾（每頁相同） ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>602 實驗室 <em class="serif">Lab 602</em></strong>
+        <p>【學校名稱】【系所名稱】<br>【地址：○○市○○區○○路○號 ○館 602 室】</p>
+      </div>
+      <div>
+        <p>Email：<a href="mailto:lab602@example.edu.tw">lab602@example.edu.tw</a><br>電話：(02) 0000-0000 分機 0000</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> 602 實驗室. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

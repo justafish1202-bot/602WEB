@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="實驗室網站">
+  <title>研究方向｜602 實驗室</title>
+  <!-- 字型：Inter（英文）、Instrument Serif（斜體強調字）、Noto Sans TC（中文） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== 導覽列（每頁相同，修改時請每頁一起改） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">602</span>
+        <span class="logo-text">602 實驗室<small><em>Laboratory</em> 602</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="professor.html">指導教授</a></li>
+        <li><a href="members.html">成員</a></li>
+        <li><a href="research.html" class="active" aria-current="page">研究方向</a></li>
+        <li><a href="publications.html">論文發表</a></li>
+        <li><a href="activities.html">活動紀錄</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg" aria-hidden="true"><div class="glow"></div></div>
+      <div class="container">
+        <p class="eyebrow">— 602 實驗室</p>
+        <h1>研究方向 <em class="serif">Research</em></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container research-list">
+        <article class="research-item">
+          <div class="research-num">01</div>
+          <div>
+            <h2>【研究主題 1】</h2>
+            <p>【簡介這個主題在做什麼、解決什麼問題、用到哪些方法，約 2 到 4 句。】</p>
+            <div class="tags"><span>【關鍵字】</span><span>【關鍵字】</span><span>【關鍵字】</span></div>
+          </div>
+        </article>
+        <article class="research-item">
+          <div class="research-num">02</div>
+          <div>
+            <h2>【研究主題 2】</h2>
+            <p>【簡介這個主題在做什麼、解決什麼問題、用到哪些方法，約 2 到 4 句。】</p>
+            <div class="tags"><span>【關鍵字】</span><span>【關鍵字】</span><span>【關鍵字】</span></div>
+          </div>
+        </article>
+        <article class="research-item">
+          <div class="research-num">03</div>
+          <div>
+            <h2>【研究主題 3】</h2>
+            <p>【簡介這個主題在做什麼、解決什麼問題、用到哪些方法，約 2 到 4 句。】</p>
+            <div class="tags"><span>【關鍵字】</span><span>【關鍵字】</span><span>【關鍵字】</span></div>
+          </div>
+        </article>
+        <article class="research-item">
+          <div class="research-num">04</div>
+          <div>
+            <h2>【研究主題 4】</h2>
+            <p>【簡介這個主題在做什麼、解決什麼問題、用到哪些方法，約 2 到 4 句。】</p>
+            <div class="tags"><span>【關鍵字】</span><span>【關鍵字】</span><span>【關鍵字】</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 頁尾（每頁相同） ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>602 實驗室 <em class="serif">Lab 602</em></strong>
+        <p>【學校名稱】【系所名稱】<br>【地址：○○市○○區○○路○號 ○館 602 室】</p>
+      </div>
+      <div>
+        <p>Email：<a href="mailto:lab602@example.edu.tw">lab602@example.edu.tw</a><br>電話：(02) 0000-0000 分機 0000</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> 602 實驗室. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

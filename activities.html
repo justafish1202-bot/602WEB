@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="實驗室網站">
+  <title>活動紀錄｜602 實驗室</title>
+  <!-- 字型：Inter（英文）、Instrument Serif（斜體強調字）、Noto Sans TC（中文） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== 導覽列（每頁相同，修改時請每頁一起改） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">602</span>
+        <span class="logo-text">602 實驗室<small><em>Laboratory</em> 602</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="professor.html">指導教授</a></li>
+        <li><a href="members.html">成員</a></li>
+        <li><a href="research.html">研究方向</a></li>
+        <li><a href="publications.html">論文發表</a></li>
+        <li><a href="activities.html" class="active" aria-current="page">活動紀錄</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg" aria-hidden="true"><div class="glow"></div></div>
+      <div class="container">
+        <p class="eyebrow">— 602 實驗室</p>
+        <h1>活動紀錄 <em class="serif">Activities</em></h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- 換照片：放進 images/activities/，再改 img 的 src。點照片可放大檢視 -->
+        <div class="activity-year">
+          <h2>2026</h2>
+          <div class="activity-grid">
+            <figure class="card activity-card">
+              <img src="images/activities/placeholder.svg" alt="【研討會名稱】參訪照片">
+              <figcaption><time>2026-11</time><h3>【研討會名稱】參訪</h3><p>【活動簡短說明】</p></figcaption>
+            </figure>
+            <figure class="card activity-card">
+              <img src="images/activities/placeholder.svg" alt="新生迎新聚餐照片">
+              <figcaption><time>2026-09</time><h3>新生迎新聚餐</h3><p>【活動簡短說明】</p></figcaption>
+            </figure>
+            <figure class="card activity-card">
+              <img src="images/activities/placeholder.svg" alt="畢業歡送會照片">
+              <figcaption><time>2026-06</time><h3>畢業歡送會</h3><p>【活動簡短說明】</p></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="activity-year">
+          <h2>2025</h2>
+          <div class="activity-grid">
+            <figure class="card activity-card">
+              <img src="images/activities/placeholder.svg" alt="實驗室尾牙照片">
+              <figcaption><time>2025-12</time><h3>實驗室尾牙</h3><p>【活動簡短說明】</p></figcaption>
+            </figure>
+            <figure class="card activity-card">
+              <img src="images/activities/placeholder.svg" alt="【競賽名稱】參賽照片">
+              <figcaption><time>2025-08</time><h3>【競賽名稱】參賽</h3><p>【活動簡短說明】</p></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" aria-label="關閉">×</button>
+      <img src="" alt="">
+    </div>
+  </main>
+
+  <!-- ===== 頁尾（每頁相同） ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>602 實驗室 <em class="serif">Lab 602</em></strong>
+        <p>【學校名稱】【系所名稱】<br>【地址：○○市○○區○○路○號 ○館 602 室】</p>
+      </div>
+      <div>
+        <p>Email：<a href="mailto:lab602@example.edu.tw">lab602@example.edu.tw</a><br>電話：(02) 0000-0000 分機 0000</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> 602 實驗室. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

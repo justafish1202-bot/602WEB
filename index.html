@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="實驗室網站">
+  <title>首頁｜602 實驗室</title>
+  <!-- 字型：Inter（英文）、Instrument Serif（斜體強調字）、Noto Sans TC（中文） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== 導覽列（每頁相同，修改時請每頁一起改） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">602</span>
+        <span class="logo-text">602 實驗室<small><em>Laboratory</em> 602</small></span>
+      </a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <ul>
+        <li><a href="index.html" class="active" aria-current="page">首頁</a></li>
+        <li><a href="professor.html">指導教授</a></li>
+        <li><a href="members.html">成員</a></li>
+        <li><a href="research.html">研究方向</a></li>
+        <li><a href="publications.html">論文發表</a></li>
+        <li><a href="activities.html">活動紀錄</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="planet"></div>
+        <div class="beam"></div>
+        <svg class="orbits" viewBox="0 0 800 500" aria-hidden="true">
+          <ellipse cx="420" cy="250" rx="360" ry="150" />
+          <ellipse cx="420" cy="250" rx="300" ry="210" transform="rotate(-14 420 250)" />
+          <ellipse cx="420" cy="250" rx="250" ry="120" transform="rotate(18 420 250)" />
+          <circle class="dot" cx="150" cy="140" r="4" /><circle class="dot" cx="560" cy="398" r="4" />
+          <circle class="dot" cx="690" cy="160" r="3" /><circle class="dot core" cx="60" cy="250" r="7" />
+        </svg>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow">【學校名稱】【系所名稱】</p>
+        <h1>探索未知的<br><em class="serif">next frontier</em></h1>
+        <p class="hero-lead"><strong>602 實驗室</strong>【一句話介紹實驗室，例如：致力於○○與○○之研究，結合理論與實作，培育跨領域人才。】</p>
+        <div class="hero-actions">
+          <a href="research.html" class="btn btn-primary">研究方向 <span aria-hidden="true">→</span></a>
+          <a href="contact.html" class="btn btn-ghost">聯絡我們</a>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">SCROLL</div>
+    </section>
+
+    <!-- 數字亮點：改成實驗室的真實數字 -->
+    <section class="section stats-section">
+      <div class="container">
+        <div class="stats">
+          <div class="stat"><span class="stat-num">15<sup>+</sup></span><span class="stat-label">在學成員</span><p>【博士生與碩士生人數】</p></div>
+          <div class="stat"><span class="stat-num">60<sup>+</sup></span><span class="stat-label">論文發表</span><p>【期刊與會議論文總數】</p></div>
+          <div class="stat"><span class="stat-num">10<sup>yrs</sup></span><span class="stat-label">成立年數</span><p>【例如：成立於 2016 年】</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">關於實驗室 <em class="serif">About</em></h2>
+          <p>【實驗室簡介第一段：成立時間、所屬系所、指導教授、研究定位。】</p>
+          <p>【實驗室簡介第二段：主要研究主題、合作單位、設備資源、學生培育方式。】</p>
+          <a href="professor.html" class="text-link">認識指導教授 →</a>
+        </div>
+        <div>
+          <h2 class="section-title">最新消息 <em class="serif">News</em></h2>
+          <ul class="news-list">
+          <li><time datetime="2026-12-01">2026-12-01</time><span>本實驗室論文獲【會議名稱】接受發表</span></li>
+          <li><time datetime="2026-11-15">2026-11-15</time><span>【學生姓名】榮獲【競賽名稱】佳作</span></li>
+          <li><time datetime="2026-10-20">2026-10-20</time><span>歡迎 2026 學年度新進碩士生加入</span></li>
+          <li><time datetime="2026-09-05">2026-09-05</time><span>實驗室招收 115 學年度碩士班學生，歡迎洽詢</span></li>
+          <li><time datetime="2026-08-18">2026-08-18</time><span>【教授姓名】教授受邀於【研討會名稱】演講</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title center">探索更多 <em class="serif">Explore</em></h2>
+        <div class="card-grid">
+          <a class="card link-card" href="members.html"><h3>實驗室成員</h3><p>博士生、碩士生與畢業校友</p></a>
+          <a class="card link-card" href="publications.html"><h3>論文發表</h3><p>依年份列出期刊與會議論文</p></a>
+          <a class="card link-card" href="activities.html"><h3>活動紀錄</h3><p>研討會、競賽與實驗室生活</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 頁尾（每頁相同） ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>602 實驗室 <em class="serif">Lab 602</em></strong>
+        <p>【學校名稱】【系所名稱】<br>【地址：○○市○○區○○路○號 ○館 602 室】</p>
+      </div>
+      <div>
+        <p>Email：<a href="mailto:lab602@example.edu.tw">lab602@example.edu.tw</a><br>電話：(02) 0000-0000 分機 0000</p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> 602 實驗室. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
